@@ -34,6 +34,12 @@ final class More_Plugins {
 	 */
 	public static function plugins() {
 		return array(
+			'cartknock'       => array(
+				'name'     => 'CartKnock',
+				'what'     => __( 'Back in stock alerts', 'cartbrim' ),
+				'line'     => __( 'Shoppers leave their email on a sold-out product. When it is back in stock, they get one email by itself.', 'cartbrim' ),
+				'settings' => 'admin.php?page=cartknock',
+			),
 			'cartmeter'       => array(
 				'name'     => 'CartMeter',
 				'what'     => __( 'Shipping progress bar', 'cartbrim' ),
