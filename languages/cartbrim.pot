@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-11T07:04:50+00:00\n"
-"Project-Id-Version: CartBrim – Side Cart for WooCommerce 1.0.1\n"
+"POT-Creation-Date: 2026-12-14T17:35:40+00:00\n"
+"Project-Id-Version: CartBrim – Side Cart for WooCommerce 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartbrim\n"
 "X-Domain: cartbrim\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -506,104 +506,112 @@ msgid "Added"
 msgstr ""
 
 #: includes/class-more-plugins.php:39
-msgid "Back in stock alerts"
+msgid "Fake order blocker for cash on delivery"
 msgstr ""
 
 #: includes/class-more-plugins.php:40
-msgid "Shoppers leave their email on a sold-out product. When it is back in stock, they get one email by itself."
+msgid "Stops fake cash on delivery orders at checkout, and shows on every order whether the buyer is good, new or risky."
 msgstr ""
 
 #: includes/class-more-plugins.php:45
-msgid "Shipping progress bar"
+msgid "Back in stock alerts"
 msgstr ""
 
 #: includes/class-more-plugins.php:46
-msgid "Shows shoppers how much more to spend for free shipping. The bar fills up as they add products."
+msgid "Shoppers leave their email on a sold-out product. When it is back in stock, they get one email by itself."
 msgstr ""
 
 #: includes/class-more-plugins.php:51
-msgid "Sticky add to cart bar"
+msgid "Shipping progress bar"
 msgstr ""
 
 #: includes/class-more-plugins.php:52
-msgid "Keeps the Add to cart button on screen while shoppers scroll down a product page."
+msgid "Shows shoppers how much more to spend for free shipping. The bar fills up as they add products."
 msgstr ""
 
 #: includes/class-more-plugins.php:57
-msgid "Buy Now button and quick order form"
+msgid "Sticky add to cart bar"
 msgstr ""
 
 #: includes/class-more-plugins.php:58
+msgid "Keeps the Add to cart button on screen while shoppers scroll down a product page."
+msgstr ""
+
+#: includes/class-more-plugins.php:63
+msgid "Buy Now button and quick order form"
+msgstr ""
+
+#: includes/class-more-plugins.php:64
 msgid "Shoppers skip the cart and checkout: one short form, and you get a normal WooCommerce order. Made for cash on delivery."
 msgstr ""
 
-#: includes/class-more-plugins.php:91
+#: includes/class-more-plugins.php:97
 msgid "More plugins from Plugin Nest"
 msgstr ""
 
-#: includes/class-more-plugins.php:92
+#: includes/class-more-plugins.php:98
 msgid "From the makers of CartBrim. Free on WordPress.org, and each one adds one useful thing to your shop."
 msgstr ""
 
-#: includes/class-more-plugins.php:118
+#: includes/class-more-plugins.php:124
 msgid "Need a plugin like this?"
 msgstr ""
 
-#: includes/class-more-plugins.php:119
+#: includes/class-more-plugins.php:125
 msgid "We build custom WordPress and WooCommerce plugins."
 msgstr ""
 
-#: includes/class-more-plugins.php:122
+#: includes/class-more-plugins.php:128
 msgid "Get a free quote"
 msgstr ""
 
-#: includes/class-more-plugins.php:123
+#: includes/class-more-plugins.php:129
 msgid "(opens in a new tab)"
 msgstr ""
 
-#: includes/class-more-plugins.php:140
+#: includes/class-more-plugins.php:146
 msgid "Active"
 msgstr ""
 
-#: includes/class-more-plugins.php:141
+#: includes/class-more-plugins.php:147
 msgid "Open settings"
 msgstr ""
 
 #. translators: %s: plugin name.
-#: includes/class-more-plugins.php:158
+#: includes/class-more-plugins.php:164
 #, php-format
 msgid "Activate %s"
 msgstr ""
 
-#: includes/class-more-plugins.php:158
+#: includes/class-more-plugins.php:164
 msgid "Activate"
 msgstr ""
 
-#: includes/class-more-plugins.php:160
+#: includes/class-more-plugins.php:166
 msgid "Installed"
 msgstr ""
 
 #. translators: %s: plugin name.
-#: includes/class-more-plugins.php:188
+#: includes/class-more-plugins.php:194
 #, php-format
 msgid "Install %s now"
 msgstr ""
 
-#: includes/class-more-plugins.php:188
+#: includes/class-more-plugins.php:194
 msgid "Install now"
 msgstr ""
 
 #. translators: %s: plugin name.
-#: includes/class-more-plugins.php:190
+#: includes/class-more-plugins.php:196
 #, php-format
 msgid "More details about %s"
 msgstr ""
 
-#: includes/class-more-plugins.php:190
+#: includes/class-more-plugins.php:196
 msgid "More details"
 msgstr ""
 
-#: includes/class-more-plugins.php:194
+#: includes/class-more-plugins.php:200
 msgid "See it on WordPress.org"
 msgstr ""
 

@@ -34,6 +34,12 @@ final class More_Plugins {
 	 */
 	public static function plugins() {
 		return array(
+			'cartfence'       => array(
+				'name'     => 'CartFence',
+				'what'     => __( 'Fake order blocker for cash on delivery', 'cartbrim' ),
+				'line'     => __( 'Stops fake cash on delivery orders at checkout, and shows on every order whether the buyer is good, new or risky.', 'cartbrim' ),
+				'settings' => 'admin.php?page=cartfence',
+			),
 			'cartknock'       => array(
 				'name'     => 'CartKnock',
 				'what'     => __( 'Back in stock alerts', 'cartbrim' ),
