@@ -4,7 +4,7 @@ Tags: side cart, woocommerce, mini cart, ajax cart, cart drawer
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -90,6 +90,9 @@ Yes, under WooCommerce → CartBrim → Side cart → Cart button in the corner.
 5. Settings with live preview.
 
 == Changelog ==
+
+= 1.0.3 =
+* More plugins tab: CartBond, our advance payment for cash on delivery, is now on WordPress.org. Tested with WooCommerce 11.4.
 
 = 1.0.2 =
 * More plugins tab: CartFence, our fake order blocker for cash on delivery, is now on WordPress.org.

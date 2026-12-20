@@ -3,7 +3,7 @@
  * Plugin Name:          CartBrim – Side Cart for WooCommerce
  * Plugin URI:           https://oneclickorderpro.com/cartbrim/
  * Description:          A side cart that slides in after Add to cart. Shoppers change quantities and go to checkout without leaving the page.
- * Version:              1.0.2
+ * Version:              1.0.3
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -14,14 +14,14 @@
  * Text Domain:          cartbrim
  * Domain Path:          /languages
  * WC requires at least: 8.5
- * WC tested up to:      11.3
+ * WC tested up to:      11.4
  *
  * @package CartBrim
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CARTBRIM_VERSION', '1.0.2' );
+define( 'CARTBRIM_VERSION', '1.0.3' );
 define( 'CARTBRIM_FILE', __FILE__ );
 define( 'CARTBRIM_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CARTBRIM_URL', plugin_dir_url( __FILE__ ) );
